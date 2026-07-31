@@ -1,0 +1,298 @@
+body {
+    background-image: url("../content/dark.png"); /* Note: '../' moves out of the styles folder to find content */
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    background-position: center;
+    background-color: #1a120b; /* Dark forge charcoal fallback */
+    font-family: 'Almendra', serif; /* Highly legible historic serif font */
+    color: #f4ecd8; /* Parchment cream fill text */
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Intentional Headings Hierarchy */
+h1, h2, h3, h4 {
+    font-family: 'MedievalSharp', cursive;
+    color: #d4af37; /* Burnished Royal Gold primary headings */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* ==========================================================================
+   SECTION 1: THE INTRO / HEADER
+   ========================================================================== */
+header {
+    padding: 5px 15px 5px 15px;
+    text-align: center;
+}
+
+    header h1 {
+        font-family: 'Cinzel Decorative', serif; /* Royal script banner */
+        font-size: 6.5rem;
+        margin-bottom: 0px;
+        margin-top: 10px;
+        color: #e5c158;
+    }
+
+    header p {
+        font-size: 2.2rem;
+        color: #bfa37a; /* Muted armor bronze accents */
+        font-style: italic;
+        margin-bottom: 75px;
+    }
+
+/* ==========================================================================
+   SECTION 2: THE INFO BAR (STATUS PANEL)
+   ========================================================================== */
+.info-bar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: rgba(43, 32, 22, 0.9); /* Opaque wooden core overlay */
+    padding: 20px;
+    margin: 0 auto 40px auto;
+    max-width: 1200px;
+    border: 3px double #d4af37; /* Double-line engraved border rim */
+    border-radius: 4px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.7);
+}
+
+.info-item {
+    color: #ffd700;
+    font-size: 2.4rem;
+    font-weight: bold;
+    font-family: 'MedievalSharp', cursive;
+}
+
+.objective-item {
+    color: #a3c9a8; /* Forest emerald green active quest mark */
+    font-size: 2.2rem;
+}
+
+/* ==========================================================================
+   SECTION 3: THE MAIN STRUCTURED LAYOUT & MEDIEVAL CARDS
+   ========================================================================== */
+.pause-layout {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch; /* Enforces equal vertical heights on columns */
+    gap: 30px; /* Precise visual breathing spacing */
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Medieval Bounding Card Components */
+.medieval-card {
+    flex: 1;
+    background: #2c2219; /* Cast iron deep core */
+    border: 2px solid #5a4531; /* Fortified wood trim panel edge */
+    border-radius: 8px;
+    padding: 30px 25px;
+    box-shadow: inset 0 0 20px rgba(0,0,0,0.6), 0 8px 16px rgba(0,0,0,0.5);
+    display: flex;
+    flex-direction: column;
+}
+
+/* Column A: Action Menu Styles */
+.menu-container {
+    gap: 20px;
+}
+
+button {
+    width: 100%;
+    padding: 18px 10px;
+    cursor: pointer;
+    font-family: 'MedievalSharp', cursive;
+    font-size: 2.4rem;
+    color: #d4af37;
+    background: #802020; 
+    border: 2px solid #4a1515;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    clip-path: polygon(5% 0%, 95% 0%, 100% 50%, 95% 100%, 5% 100%, 0% 50%);
+}
+
+    button:hover {
+        transform: translateY(-3px) scale(1.02); /* Active kinetic feedback */
+        background-color: #d4af37;
+        color: #2c2219;
+        border-color: #ffd700;
+        box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+    }
+
+/* Column B: Control Guides Styles */
+.guides-container h3 {
+    font-size: 2.6rem;
+    text-align: center;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #d4af37;
+    padding-bottom: 10px;
+}
+
+.guide-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 1px dashed #5a4531;
+    padding-bottom: 8px;
+}
+
+    .guide-line p {
+        font-size: 2.0rem;
+        color: #f4ecd8;
+        margin: 0;
+    }
+
+/* Input Badges Styled like Stone Runes */
+.key-cap {
+    background: #1e1610;
+    color: #ffd700;
+    padding: 4px 14px;
+    border-radius: 4px;
+    border: 1px solid #d4af37;
+    box-shadow: 0 3px 0px #000;
+    font-weight: bold;
+    font-size: 1.2rem;
+    padding-right:-20px;
+    font-family: 'MedievalSharp', cursive;
+    display: inline-block;
+}
+
+/* Column C: Codex Asset Viewport styles */
+.image-container {
+    flex: 1.1;
+    padding: 20px;
+}
+
+    .image-container img {
+        display: block;
+        height: auto;
+        width: 100%;
+        border: 3px solid #d4af37;
+        border-radius: 4px;
+        margin-bottom: 20px;
+    }
+
+/* Stats Scroll Backdrop Layer mimicking aged paper skins */
+.parchment-stats {
+    background-color: #f2e6ce;
+    padding: 12px;
+    border-radius: 4px;
+    border: 1px solid #c2b292;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.15);
+}
+
+    .parchment-stats p {
+        font-family: 'Almendra', serif;
+        text-align: center;
+        font-size: 1.9rem;
+        color: #4a3319; /* Dark brown oak ink text lines */
+        font-weight: bold;
+        margin: 0;
+    }
+
+/* ==========================================================================
+   SECTION 4: THE FOOTER
+   ========================================================================= */
+footer {
+    margin-top: 20px;
+    border-top: 3px double #5a4531;
+}
+
+.copyright {
+    background-color: #110b07;
+    padding: 15px;
+}
+
+    .copyright p {
+        text-align: center;
+        font-size: 1.5rem;
+        color: #8c7662;
+        margin: 0;
+        letter-spacing: 2px;
+    }
+
+.footer-resources {
+    background-color: #1c1510;
+    padding: 30px;
+}
+
+    .footer-resources p {
+        font-size: 2.2rem;
+        color: #d4af37;
+        margin-bottom: 15px;
+        font-family: 'MedievalSharp', cursive;
+    }
+
+    .footer-resources ul {
+        list-style: square;
+        padding-left: 20px;
+    }
+
+    .footer-resources li {
+        margin-bottom: 8px;
+    }
+
+/* Medieval Link Stains */
+a:link, a:visited {
+    text-decoration: none;
+    color: #bfa37a;
+    font-size: 1.8rem;
+    transition: color 0.2s ease;
+    display: inline;
+}
+
+a:hover, a:active {
+    text-decoration: underline;
+    color: #ffd700;
+}
+
+.close-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    max-width: 1300px;
+    margin: 30px auto 20px;
+    padding-right: -20px;
+}
+.close-box {
+    width: 100px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border: 2px solid #333;
+    border-radius: 8px;
+    background: rgba(43, 32, 22, 0.9);
+}
+
+
+
+/* ==========================================================================
+   RESPONSIVE DESIGN BREAKPOINTS
+   ========================================================================== */
+@media (max-width: 992px) {
+    .pause-layout {
+        flex-direction: column;
+        padding: 0 15px;
+        gap: 25px;
+        align-items: center;
+    }
+
+    .medieval-card {
+        width: 100%;
+        max-width: 600px;
+    }
+
+    .info-bar {
+        flex-direction: column;
+        gap: 12px;
+        width: calc(100% - 30px);
+        text-align: center;
+    }
+}
